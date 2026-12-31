@@ -2,7 +2,7 @@
    Types : 15 L'éveil de l'île, 16 le lot L'éveil + Les gardiens, 17 La trilogie de l'île.
    La fin de l'accès n'efface rien, et la page « Aide » reste toujours ouverte.
    MODE : apercu = la version de Sophie, jamais bloquée ; vente = il faut un code. */
-const MODE='vente',ACHAT='',PRIX='14,90 €',TYPES=[15,16,17],API='https://neuroquete-acces.neuropsychologue-garcia.workers.dev',PK='uyXZdWh6hIUXddH6llxClPlMTbNWJMI0lRwxG4VqoaQ=',CGV='https://sophiegarcia38200.wixsite.com/neuropsychologue/cgv',KA='eveil-ile-acces';
+const MODE='vente',ACHAT='https://payhip.com/b/hJgcj',PRIX='14,90 €',TYPES=[15,16,17],API='https://neuroquete-acces.neuropsychologue-garcia.workers.dev',PK='uyXZdWh6hIUXddH6llxClPlMTbNWJMI0lRwxG4VqoaQ=',CGV='https://sophiegarcia38200.wixsite.com/neuropsychologue/cgv',KA='eveil-ile-acces';
 let rouvre=()=>{};
 let SIM='',ac0={};
 const lireA=()=>{try{return JSON.parse(localStorage.getItem(KA))||{}}catch(e){return ac0}},ecrireA=a=>{ac0=a;try{localStorage.setItem(KA,JSON.stringify(a))}catch(e){}};
